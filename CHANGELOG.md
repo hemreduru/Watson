@@ -12,6 +12,10 @@ and this project adheres to
 
 - Add a Nix flake development shell (with direnv support)
 
+### Fixed
+
+- Stop the running frame at the requested time when using `restart --stop --at`.
+
 ## [3.0.2] - 2026-11-26
 
 ### Fixed
